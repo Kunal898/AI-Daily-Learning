@@ -2021,5 +2021,22 @@
       "Machine Learning": "Kernel Methods & Support Vector Machines (SVM) Dual Formulation (Day 335)",
       "Interview Questions": "Explain the CAP Theorem and PACELC extension with real-world database examples. (Day 335)"
     }
+  },
+  {
+    "date": "2026-12-02",
+    "day_num": 336,
+    "file_path": "output/2026-12-02.md",
+    "topics": {
+      "Python": "Subprocess Pipelines and Non-blocking I/O (Day 336)",
+      "SQL": "Optimizing Lateral Joins for Correlated Subqueries (Day 336)",
+      "Cybersecurity": "OAuth 2.1 PKCE Flow for Single Page Applications (SPAs) (Day 336)",
+      "Data Analysis": "Pandas Category Types & Memory Footprint Optimization (Day 336)",
+      "Linux": "Linux Kernel Parameter Tuning via sysctl.conf (Day 336)",
+      "Git": "Configuring Advanced Aliases and Custom Git Subcommands (Day 336)",
+      "Networking": "WebSocket Protocol Handshake & Frame Decoding (Day 336)",
+      "Docker": "Securing Containers with Seccomp Profiles and AppArmor (Day 336)",
+      "Machine Learning": "Convolutional Neural Network Architectures (ResNet Residual Connections) (Day 336)",
+      "Interview Questions": "What happens step-by-step when you type `https://google.com` into your browser address bar? (Day 336)"
+    }
   }
 ]
