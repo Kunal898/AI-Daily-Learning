@@ -5,35 +5,35 @@
 <!-- STATS:START -->
 ### 📊 Live Learning Statistics
 
-![Total Lessons](https://img.shields.io/badge/Total_Lessons-122-blue?style=for-the-badge&logo=book)
-![Progress](https://img.shields.io/badge/Progress-33.42%25-brightgreen?style=for-the-badge&logo=github)
-![Total Words](https://img.shields.io/badge/Words_Generated-192531-purple?style=for-the-badge)
+![Total Lessons](https://img.shields.io/badge/Total_Lessons-123-blue?style=for-the-badge&logo=book)
+![Progress](https://img.shields.io/badge/Progress-33.7%25-brightgreen?style=for-the-badge&logo=github)
+![Total Words](https://img.shields.io/badge/Words_Generated-194116-purple?style=for-the-badge)
 
-**Curriculum Progress:** `[██████░░░░░░░░░░░░░░] 33.42%` (Target: 365 Days)
+**Curriculum Progress:** `[██████░░░░░░░░░░░░░░] 33.7%` (Target: 365 Days)
 
 | Metric | Value |
 | --- | --- |
-| 📚 **Total Lessons** | `122` / 365 |
-| 📅 **Latest Lesson** | [2026-12-04](output/2026-12-04.md) |
-| 📝 **Total Words Written** | `192,531` words |
-| 🎯 **Progress Percentage** | `33.42%` |
+| 📚 **Total Lessons** | `123` / 365 |
+| 📅 **Latest Lesson** | [2026-12-05](output/2026-12-05.md) |
+| 📝 **Total Words Written** | `194,116` words |
+| 🎯 **Progress Percentage** | `33.7%` |
 | 🌐 **Domains Covered** | `11 Core Tech Domains` |
 
 #### 📂 Domain Module Breakdown
 | Technical Domain | Lessons Generated | Status |
 | --- | --- | --- |
-| Python | `122` lessons | 🟢 Active |
-| SQL | `122` lessons | 🟢 Active |
-| Cybersecurity | `122` lessons | 🟢 Active |
-| Data Analysis | `122` lessons | 🟢 Active |
-| Linux | `122` lessons | 🟢 Active |
-| Git | `122` lessons | 🟢 Active |
-| Networking | `122` lessons | 🟢 Active |
-| Docker | `122` lessons | 🟢 Active |
-| Machine Learning | `122` lessons | 🟢 Active |
-| Coding Challenge | `122` lessons | 🟢 Active |
-| Interview Questions | `122` lessons | 🟢 Active |
-| Quiz | `122` lessons | 🟢 Active |
+| Python | `123` lessons | 🟢 Active |
+| SQL | `123` lessons | 🟢 Active |
+| Cybersecurity | `123` lessons | 🟢 Active |
+| Data Analysis | `123` lessons | 🟢 Active |
+| Linux | `123` lessons | 🟢 Active |
+| Git | `123` lessons | 🟢 Active |
+| Networking | `123` lessons | 🟢 Active |
+| Docker | `123` lessons | 🟢 Active |
+| Machine Learning | `123` lessons | 🟢 Active |
+| Coding Challenge | `123` lessons | 🟢 Active |
+| Interview Questions | `123` lessons | 🟢 Active |
+| Quiz | `123` lessons | 🟢 Active |
 <!-- STATS:END -->
 
 ## 🎯 Repository Overview

@@ -2072,5 +2072,22 @@
       "Machine Learning": "Evaluating Classification Models: ROC-AUC, PR-AUC, and F1-Score (Day 338)",
       "Interview Questions": "Explain Microservices Saga Pattern (Choreography vs Orchestration) for distributed transactions. (Day 338)"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "day_num": 339,
+    "file_path": "output/2026-12-05.md",
+    "topics": {
+      "Python": "GIL Workarounds using Multiprocessing Pools (Day 339)",
+      "SQL": "Database Transactions & Savepoints Management (Day 339)",
+      "Cybersecurity": "SQL Injection Mitigation using Parameterized Statements (Day 339)",
+      "Data Analysis": "Correlation Heatmaps & Feature Selection via Mutual Information (Day 339)",
+      "Linux": "Automating Backup Pipelines with rsync, tar, and gpg (Day 339)",
+      "Git": "Resolving Complex Merge Conflicts with 3-Way Merge (`diff3`) (Day 339)",
+      "Networking": "eBPF (Extended Berkeley Packet Filter) Kernel Packet Inspection (Day 339)",
+      "Docker": "Building Multi-Platform Images with Docker Buildx & QEMU (Day 339)",
+      "Machine Learning": "Reinforcement Learning with Proximal Policy Optimization (PPO) (Day 339)",
+      "Interview Questions": "What is the difference between Hard Links and Soft (Symbolic) Links in Linux file systems? (Day 339)"
+    }
   }
 ]
