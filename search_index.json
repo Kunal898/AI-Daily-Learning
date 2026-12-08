@@ -2123,5 +2123,22 @@
       "Machine Learning": "AdamW Optimizer with Decoupled Weight Decay Mechanics (Day 341)",
       "Interview Questions": "What is the difference between Process and Thread context switching overhead? (Day 341)"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "day_num": 342,
+    "file_path": "output/2026-12-08.md",
+    "topics": {
+      "Python": "Memory Optimization with __slots__ (Day 342)",
+      "SQL": "Query Execution Plan Analysis using EXPLAIN ANALYZE (Day 342)",
+      "Cybersecurity": "AES-256-GCM Authenticated Encryption vs Cipher Block Chaining (CBC) (Day 342)",
+      "Data Analysis": "Automated Data Quality Auditing with Great Expectations (Day 342)",
+      "Linux": "Writing Systemd Service Units with Auto-Restart & Resource Limits (Day 342)",
+      "Git": "Binary Search Bug Hunting with `git bisect run` (Day 342)",
+      "Networking": "DNS Resolution Flow: Recursive Resolver vs Authoritative Nameservers (Day 342)",
+      "Docker": "Container Rootless Execution Mode & User Namespaces (Day 342)",
+      "Machine Learning": "Low-Rank Adaptation (LoRA) for Fine-Tuning LLMs (Day 342)",
+      "Interview Questions": "Explain database connection pooling and how to prevent connection exhaustion. (Day 342)"
+    }
   }
 ]
