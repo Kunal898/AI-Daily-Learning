@@ -130,6 +130,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 341** (`2026-12-07`): [Zero Trust Architecture & Micro-segmentation Principles (Day 341)](output/2026-12-07.md)
 - **Day 342** (`2026-12-08`): [AES-256-GCM Authenticated Encryption vs Cipher Block Chaining (CBC) (Day 342)](output/2026-12-08.md)
 - **Day 343** (`2026-12-09`): [OWASP Top 10: Server-Side Request Forgery (SSRF) Hardening (Day 343)](output/2026-12-09.md)
+- **Day 344** (`2026-12-10`): [Content Security Policy (CSP) Level 3 Implementation & Nonce Usage (Day 344)](output/2026-12-10.md)
 
 ## Data Analysis
 - **Day 217** (`2026-08-05`): [Handling Imbalanced Datasets with SMOTE and Class Weights (Day 217)](output/2026-08-05.md)
@@ -259,6 +260,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 341** (`2026-12-07`): [Vectorized Calculations with NumPy Broadcasting (Day 341)](output/2026-12-07.md)
 - **Day 342** (`2026-12-08`): [Automated Data Quality Auditing with Great Expectations (Day 342)](output/2026-12-08.md)
 - **Day 343** (`2026-12-09`): [Time-Series Forecasting & Exponential Smoothing (Day 343)](output/2026-12-09.md)
+- **Day 344** (`2026-12-10`): [Outlier Detection via Isolation Forests and Z-score Analysis (Day 344)](output/2026-12-10.md)
 
 ## Docker
 - **Day 217** (`2026-08-05`): [Dockerfile Best Practices: Distroless Base Images (Day 217)](output/2026-08-05.md)
@@ -388,6 +390,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 341** (`2026-12-07`): [Docker Compose v2 Environment Files & Secret Injection (Day 341)](output/2026-12-07.md)
 - **Day 342** (`2026-12-08`): [Container Rootless Execution Mode & User Namespaces (Day 342)](output/2026-12-08.md)
 - **Day 343** (`2026-12-09`): [Optimizing Layer Cache using BuildKit Cache Mounts (`--mount=type=cache`) (Day 343)](output/2026-12-09.md)
+- **Day 344** (`2026-12-10`): [Container Storage Drivers (Overlay2) & Volume Performance Tuning (Day 344)](output/2026-12-10.md)
 
 ## Git
 - **Day 217** (`2026-08-05`): [Signing Commits with GPG / SSH Keys for Provenance (Day 217)](output/2026-08-05.md)
@@ -517,6 +520,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 341** (`2026-12-07`): [Interactive Rebase (`git rebase -i`) Masterclass (Day 341)](output/2026-12-07.md)
 - **Day 342** (`2026-12-08`): [Binary Search Bug Hunting with `git bisect run` (Day 342)](output/2026-12-08.md)
 - **Day 343** (`2026-12-09`): [Custom Client-Side Hooks & Pre-commit Enforcement (Day 343)](output/2026-12-09.md)
+- **Day 344** (`2026-12-10`): [Git Submodules vs Git Subtree for Monorepos (Day 344)](output/2026-12-10.md)
 
 ## Interview Questions
 - **Day 217** (`2026-08-05`): [How do you handle Deadlocks in distributed database systems? (Day 217)](output/2026-08-05.md)
@@ -646,6 +650,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 341** (`2026-12-07`): [What is the difference between Process and Thread context switching overhead? (Day 341)](output/2026-12-07.md)
 - **Day 342** (`2026-12-08`): [Explain database connection pooling and how to prevent connection exhaustion. (Day 342)](output/2026-12-08.md)
 - **Day 343** (`2026-12-09`): [How does Garbage Collection operate in Python vs Java vs Go? (Day 343)](output/2026-12-09.md)
+- **Day 344** (`2026-12-10`): [Design a URL Shortener Service (e.g., TinyURL) with Base62 Encoding. (Day 344)](output/2026-12-10.md)
 
 ## Linux
 - **Day 217** (`2026-08-05`): [Cgroups v2 and Resource Quota Allocation for Processes (Day 217)](output/2026-08-05.md)
@@ -775,6 +780,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 341** (`2026-12-07`): [Mastering AWK Text Processing & Column Aggregations (Day 341)](output/2026-12-07.md)
 - **Day 342** (`2026-12-08`): [Writing Systemd Service Units with Auto-Restart & Resource Limits (Day 342)](output/2026-12-08.md)
 - **Day 343** (`2026-12-09`): [SSH Tunneling, Port Forwarding, and Dynamic SOCKS Proxies (Day 343)](output/2026-12-09.md)
+- **Day 344** (`2026-12-10`): [File Access Control Lists (FACL) with setfacl and getfacl (Day 344)](output/2026-12-10.md)
 
 ## Machine Learning
 - **Day 217** (`2026-08-05`): [Autoencoders & Variational Latent Space Regularization (Day 217)](output/2026-08-05.md)
@@ -904,6 +910,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 341** (`2026-12-07`): [AdamW Optimizer with Decoupled Weight Decay Mechanics (Day 341)](output/2026-12-07.md)
 - **Day 342** (`2026-12-08`): [Low-Rank Adaptation (LoRA) for Fine-Tuning LLMs (Day 342)](output/2026-12-08.md)
 - **Day 343** (`2026-12-09`): [Quantization Aware Training (QAT) vs Post-Training Quantization (PTQ) (Day 343)](output/2026-12-09.md)
+- **Day 344** (`2026-12-10`): [Gradient Boosting Decision Trees (LightGBM vs XGBoost vs CatBoost) (Day 344)](output/2026-12-10.md)
 
 ## Networking
 - **Day 217** (`2026-08-05`): [gRPC vs REST API Performance over HTTP/2 (Day 217)](output/2026-08-05.md)
@@ -1033,6 +1040,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 341** (`2026-12-07`): [TCP 3-Way Handshake & SYN Flood Attack Mitigation (Day 341)](output/2026-12-07.md)
 - **Day 342** (`2026-12-08`): [DNS Resolution Flow: Recursive Resolver vs Authoritative Nameservers (Day 342)](output/2026-12-08.md)
 - **Day 343** (`2026-12-09`): [HTTP/2 Multiplexing vs HTTP/3 QUIC (UDP Transport) (Day 343)](output/2026-12-09.md)
+- **Day 344** (`2026-12-10`): [CIDR Subnetting & IP Route Calculation in Python (Day 344)](output/2026-12-10.md)
 
 ## Python
 - **Day 217** (`2026-08-05`): [Functional Programming with functools.reduce and partial (Day 217)](output/2026-08-05.md)
@@ -1162,6 +1170,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 341** (`2026-12-07`): [Concurrency with asyncio.TaskGroup (Day 341)](output/2026-12-07.md)
 - **Day 342** (`2026-12-08`): [Memory Optimization with __slots__ (Day 342)](output/2026-12-08.md)
 - **Day 343** (`2026-12-09`): [Descriptor Protocol and Property Implementation (Day 343)](output/2026-12-09.md)
+- **Day 344** (`2026-12-10`): [Weak References & Memory Leak Prevention (Day 344)](output/2026-12-10.md)
 
 ## SQL
 - **Day 217** (`2026-08-05`): [Materialized Views & Incremental Refresh Pipelines (Day 217)](output/2026-08-05.md)
@@ -1291,4 +1300,5 @@ Browse daily lessons filtered by technical domain.
 - **Day 341** (`2026-12-07`): [B-Tree vs Generalized Inverted Index (GIN) Performance Tuning (Day 341)](output/2026-12-07.md)
 - **Day 342** (`2026-12-08`): [Query Execution Plan Analysis using EXPLAIN ANALYZE (Day 342)](output/2026-12-08.md)
 - **Day 343** (`2026-12-09`): [ACID Compliance & Isolation Levels (READ COMMITTED vs SERIALIZABLE) (Day 343)](output/2026-12-09.md)
+- **Day 344** (`2026-12-10`): [Partitioning Strategies: Range vs List vs Hash Partitioning (Day 344)](output/2026-12-10.md)
 
