@@ -2208,5 +2208,22 @@
       "Machine Learning": "Convolutional Neural Network Architectures (ResNet Residual Connections) (Day 346)",
       "Interview Questions": "What happens step-by-step when you type `https://google.com` into your browser address bar? (Day 346)"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "day_num": 347,
+    "file_path": "output/2026-12-13.md",
+    "topics": {
+      "Python": "Functional Programming with functools.reduce and partial (Day 347)",
+      "SQL": "Materialized Views & Incremental Refresh Pipelines (Day 347)",
+      "Cybersecurity": "Static Application Security Testing (SAST) Integration in CI/CD (Day 347)",
+      "Data Analysis": "Handling Imbalanced Datasets with SMOTE and Class Weights (Day 347)",
+      "Linux": "Cgroups v2 and Resource Quota Allocation for Processes (Day 347)",
+      "Git": "Signing Commits with GPG / SSH Keys for Provenance (Day 347)",
+      "Networking": "gRPC vs REST API Performance over HTTP/2 (Day 347)",
+      "Docker": "Dockerfile Best Practices: Distroless Base Images (Day 347)",
+      "Machine Learning": "Autoencoders & Variational Latent Space Regularization (Day 347)",
+      "Interview Questions": "How do you handle Deadlocks in distributed database systems? (Day 347)"
+    }
   }
 ]
