@@ -5,35 +5,35 @@
 <!-- STATS:START -->
 ### 📊 Live Learning Statistics
 
-![Total Lessons](https://img.shields.io/badge/Total_Lessons-139-blue?style=for-the-badge&logo=book)
-![Progress](https://img.shields.io/badge/Progress-38.08%25-brightgreen?style=for-the-badge&logo=github)
-![Total Words](https://img.shields.io/badge/Words_Generated-219388-purple?style=for-the-badge)
+![Total Lessons](https://img.shields.io/badge/Total_Lessons-140-blue?style=for-the-badge&logo=book)
+![Progress](https://img.shields.io/badge/Progress-38.36%25-brightgreen?style=for-the-badge&logo=github)
+![Total Words](https://img.shields.io/badge/Words_Generated-220934-purple?style=for-the-badge)
 
-**Curriculum Progress:** `[███████░░░░░░░░░░░░░] 38.08%` (Target: 365 Days)
+**Curriculum Progress:** `[███████░░░░░░░░░░░░░] 38.36%` (Target: 365 Days)
 
 | Metric | Value |
 | --- | --- |
-| 📚 **Total Lessons** | `139` / 365 |
-| 📅 **Latest Lesson** | [2026-12-21](output/2026-12-21.md) |
-| 📝 **Total Words Written** | `219,388` words |
-| 🎯 **Progress Percentage** | `38.08%` |
+| 📚 **Total Lessons** | `140` / 365 |
+| 📅 **Latest Lesson** | [2026-12-22](output/2026-12-22.md) |
+| 📝 **Total Words Written** | `220,934` words |
+| 🎯 **Progress Percentage** | `38.36%` |
 | 🌐 **Domains Covered** | `11 Core Tech Domains` |
 
 #### 📂 Domain Module Breakdown
 | Technical Domain | Lessons Generated | Status |
 | --- | --- | --- |
-| Python | `139` lessons | 🟢 Active |
-| SQL | `139` lessons | 🟢 Active |
-| Cybersecurity | `139` lessons | 🟢 Active |
-| Data Analysis | `139` lessons | 🟢 Active |
-| Linux | `139` lessons | 🟢 Active |
-| Git | `139` lessons | 🟢 Active |
-| Networking | `139` lessons | 🟢 Active |
-| Docker | `139` lessons | 🟢 Active |
-| Machine Learning | `139` lessons | 🟢 Active |
-| Coding Challenge | `139` lessons | 🟢 Active |
-| Interview Questions | `139` lessons | 🟢 Active |
-| Quiz | `139` lessons | 🟢 Active |
+| Python | `140` lessons | 🟢 Active |
+| SQL | `140` lessons | 🟢 Active |
+| Cybersecurity | `140` lessons | 🟢 Active |
+| Data Analysis | `140` lessons | 🟢 Active |
+| Linux | `140` lessons | 🟢 Active |
+| Git | `140` lessons | 🟢 Active |
+| Networking | `140` lessons | 🟢 Active |
+| Docker | `140` lessons | 🟢 Active |
+| Machine Learning | `140` lessons | 🟢 Active |
+| Coding Challenge | `140` lessons | 🟢 Active |
+| Interview Questions | `140` lessons | 🟢 Active |
+| Quiz | `140` lessons | 🟢 Active |
 <!-- STATS:END -->
 
 ## 🎯 Repository Overview
