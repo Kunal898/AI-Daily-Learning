@@ -2446,5 +2446,22 @@
       "Machine Learning": "MLOps Model Lineage Tracking & Registry with MLflow (Day 360)",
       "Interview Questions": "How do you debug a memory leak in a production Python asynchronous service? (Day 360)"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "day_num": 361,
+    "file_path": "output/2026-12-27.md",
+    "topics": {
+      "Python": "Concurrency with asyncio.TaskGroup (Day 361)",
+      "SQL": "B-Tree vs Generalized Inverted Index (GIN) Performance Tuning (Day 361)",
+      "Cybersecurity": "Zero Trust Architecture & Micro-segmentation Principles (Day 361)",
+      "Data Analysis": "Vectorized Calculations with NumPy Broadcasting (Day 361)",
+      "Linux": "Mastering AWK Text Processing & Column Aggregations (Day 361)",
+      "Git": "Interactive Rebase (`git rebase -i`) Masterclass (Day 361)",
+      "Networking": "TCP 3-Way Handshake & SYN Flood Attack Mitigation (Day 361)",
+      "Docker": "Docker Compose v2 Environment Files & Secret Injection (Day 361)",
+      "Machine Learning": "AdamW Optimizer with Decoupled Weight Decay Mechanics (Day 361)",
+      "Interview Questions": "What is the difference between Process and Thread context switching overhead? (Day 361)"
+    }
   }
 ]
