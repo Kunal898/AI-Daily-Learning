@@ -2497,5 +2497,22 @@
       "Machine Learning": "Quantization Aware Training (QAT) vs Post-Training Quantization (PTQ) (Day 363)",
       "Interview Questions": "How does Garbage Collection operate in Python vs Java vs Go? (Day 363)"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "day_num": 364,
+    "file_path": "output/2026-12-30.md",
+    "topics": {
+      "Python": "Weak References & Memory Leak Prevention (Day 364)",
+      "SQL": "Partitioning Strategies: Range vs List vs Hash Partitioning (Day 364)",
+      "Cybersecurity": "Content Security Policy (CSP) Level 3 Implementation & Nonce Usage (Day 364)",
+      "Data Analysis": "Outlier Detection via Isolation Forests and Z-score Analysis (Day 364)",
+      "Linux": "File Access Control Lists (FACL) with setfacl and getfacl (Day 364)",
+      "Git": "Git Submodules vs Git Subtree for Monorepos (Day 364)",
+      "Networking": "CIDR Subnetting & IP Route Calculation in Python (Day 364)",
+      "Docker": "Container Storage Drivers (Overlay2) & Volume Performance Tuning (Day 364)",
+      "Machine Learning": "Gradient Boosting Decision Trees (LightGBM vs XGBoost vs CatBoost) (Day 364)",
+      "Interview Questions": "Design a URL Shortener Service (e.g., TinyURL) with Base62 Encoding. (Day 364)"
+    }
   }
 ]
