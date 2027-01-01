@@ -2531,5 +2531,22 @@
       "Machine Learning": "Kernel Methods & Support Vector Machines (SVM) Dual Formulation (Day 365)",
       "Interview Questions": "Explain the CAP Theorem and PACELC extension with real-world database examples. (Day 365)"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "day_num": 1,
+    "file_path": "output/2027-01-01.md",
+    "topics": {
+      "Python": "Advanced Type Annotations & ParamSpec in Python 3.12",
+      "SQL": "Advanced Window Functions: `DENSE_RANK()`, `LEAD()`, and `LAG()`",
+      "Cybersecurity": "Modern JWT Vulnerabilities & Alg None / Key Confusion Mitigation",
+      "Data Analysis": "Polars vs Pandas: High-Performance Lazy Dataframe Transformations",
+      "Linux": "Advanced Process & Memory Profiling using `htop`, `vmstat`, and `lsof`",
+      "Git": "Git Worktrees & Recovering Lost Commits via `git reflog`",
+      "Networking": "TLS 1.3 Handshake Architecture & 0-RTT Connection Resumption",
+      "Docker": "Production Multi-Stage Dockerfile for Python 3.12 Apps",
+      "Machine Learning": "Scaled Dot-Product Attention & Multi-Head Attention in Transformers",
+      "Interview Questions": "How do you design a high-availability Distributed Rate Limiter?"
+    }
   }
 ]

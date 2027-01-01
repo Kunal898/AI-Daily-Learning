@@ -152,6 +152,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 363** (`2026-12-29`): [OWASP Top 10: Server-Side Request Forgery (SSRF) Hardening (Day 363)](output/2026-12-29.md)
 - **Day 364** (`2026-12-30`): [Content Security Policy (CSP) Level 3 Implementation & Nonce Usage (Day 364)](output/2026-12-30.md)
 - **Day 365** (`2026-12-31`): [Privilege Escalation Vectors in Linux SUID Binaries (Day 365)](output/2026-12-31.md)
+- **Day 1** (`2027-01-01`): [Modern JWT Vulnerabilities & Alg None / Key Confusion Mitigation](output/2027-01-01.md)
 
 ## Data Analysis
 - **Day 217** (`2026-08-05`): [Handling Imbalanced Datasets with SMOTE and Class Weights (Day 217)](output/2026-08-05.md)
@@ -303,6 +304,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 363** (`2026-12-29`): [Time-Series Forecasting & Exponential Smoothing (Day 363)](output/2026-12-29.md)
 - **Day 364** (`2026-12-30`): [Outlier Detection via Isolation Forests and Z-score Analysis (Day 364)](output/2026-12-30.md)
 - **Day 365** (`2026-12-31`): [Dimensionality Reduction using UMAP and PCA (Day 365)](output/2026-12-31.md)
+- **Day 1** (`2027-01-01`): [Polars vs Pandas: High-Performance Lazy Dataframe Transformations](output/2027-01-01.md)
 
 ## Docker
 - **Day 217** (`2026-08-05`): [Dockerfile Best Practices: Distroless Base Images (Day 217)](output/2026-08-05.md)
@@ -454,6 +456,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 363** (`2026-12-29`): [Optimizing Layer Cache using BuildKit Cache Mounts (`--mount=type=cache`) (Day 363)](output/2026-12-29.md)
 - **Day 364** (`2026-12-30`): [Container Storage Drivers (Overlay2) & Volume Performance Tuning (Day 364)](output/2026-12-30.md)
 - **Day 365** (`2026-12-31`): [Docker Overlay Networks & Macvlan Networking Deep Dive (Day 365)](output/2026-12-31.md)
+- **Day 1** (`2027-01-01`): [Production Multi-Stage Dockerfile for Python 3.12 Apps](output/2027-01-01.md)
 
 ## Git
 - **Day 217** (`2026-08-05`): [Signing Commits with GPG / SSH Keys for Provenance (Day 217)](output/2026-08-05.md)
@@ -605,6 +608,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 363** (`2026-12-29`): [Custom Client-Side Hooks & Pre-commit Enforcement (Day 363)](output/2026-12-29.md)
 - **Day 364** (`2026-12-30`): [Git Submodules vs Git Subtree for Monorepos (Day 364)](output/2026-12-30.md)
 - **Day 365** (`2026-12-31`): [Cherry-Picking Commits across Divergent Branches (Day 365)](output/2026-12-31.md)
+- **Day 1** (`2027-01-01`): [Git Worktrees & Recovering Lost Commits via `git reflog`](output/2027-01-01.md)
 
 ## Interview Questions
 - **Day 217** (`2026-08-05`): [How do you handle Deadlocks in distributed database systems? (Day 217)](output/2026-08-05.md)
@@ -756,6 +760,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 363** (`2026-12-29`): [How does Garbage Collection operate in Python vs Java vs Go? (Day 363)](output/2026-12-29.md)
 - **Day 364** (`2026-12-30`): [Design a URL Shortener Service (e.g., TinyURL) with Base62 Encoding. (Day 364)](output/2026-12-30.md)
 - **Day 365** (`2026-12-31`): [Explain the CAP Theorem and PACELC extension with real-world database examples. (Day 365)](output/2026-12-31.md)
+- **Day 1** (`2027-01-01`): [How do you design a high-availability Distributed Rate Limiter?](output/2027-01-01.md)
 
 ## Linux
 - **Day 217** (`2026-08-05`): [Cgroups v2 and Resource Quota Allocation for Processes (Day 217)](output/2026-08-05.md)
@@ -907,6 +912,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 363** (`2026-12-29`): [SSH Tunneling, Port Forwarding, and Dynamic SOCKS Proxies (Day 363)](output/2026-12-29.md)
 - **Day 364** (`2026-12-30`): [File Access Control Lists (FACL) with setfacl and getfacl (Day 364)](output/2026-12-30.md)
 - **Day 365** (`2026-12-31`): [Network Packet Sniffing with tcpdump and TShark Filters (Day 365)](output/2026-12-31.md)
+- **Day 1** (`2027-01-01`): [Advanced Process & Memory Profiling using `htop`, `vmstat`, and `lsof`](output/2027-01-01.md)
 
 ## Machine Learning
 - **Day 217** (`2026-08-05`): [Autoencoders & Variational Latent Space Regularization (Day 217)](output/2026-08-05.md)
@@ -1058,6 +1064,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 363** (`2026-12-29`): [Quantization Aware Training (QAT) vs Post-Training Quantization (PTQ) (Day 363)](output/2026-12-29.md)
 - **Day 364** (`2026-12-30`): [Gradient Boosting Decision Trees (LightGBM vs XGBoost vs CatBoost) (Day 364)](output/2026-12-30.md)
 - **Day 365** (`2026-12-31`): [Kernel Methods & Support Vector Machines (SVM) Dual Formulation (Day 365)](output/2026-12-31.md)
+- **Day 1** (`2027-01-01`): [Scaled Dot-Product Attention & Multi-Head Attention in Transformers](output/2027-01-01.md)
 
 ## Networking
 - **Day 217** (`2026-08-05`): [gRPC vs REST API Performance over HTTP/2 (Day 217)](output/2026-08-05.md)
@@ -1209,6 +1216,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 363** (`2026-12-29`): [HTTP/2 Multiplexing vs HTTP/3 QUIC (UDP Transport) (Day 363)](output/2026-12-29.md)
 - **Day 364** (`2026-12-30`): [CIDR Subnetting & IP Route Calculation in Python (Day 364)](output/2026-12-30.md)
 - **Day 365** (`2026-12-31`): [BGP Anycast Routing & Autonomous Systems (AS) (Day 365)](output/2026-12-31.md)
+- **Day 1** (`2027-01-01`): [TLS 1.3 Handshake Architecture & 0-RTT Connection Resumption](output/2027-01-01.md)
 
 ## Python
 - **Day 217** (`2026-08-05`): [Functional Programming with functools.reduce and partial (Day 217)](output/2026-08-05.md)
@@ -1360,6 +1368,7 @@ Browse daily lessons filtered by technical domain.
 - **Day 363** (`2026-12-29`): [Descriptor Protocol and Property Implementation (Day 363)](output/2026-12-29.md)
 - **Day 364** (`2026-12-30`): [Weak References & Memory Leak Prevention (Day 364)](output/2026-12-30.md)
 - **Day 365** (`2026-12-31`): [Cython and C-Extension Binding Mechanics (Day 365)](output/2026-12-31.md)
+- **Day 1** (`2027-01-01`): [Advanced Type Annotations & ParamSpec in Python 3.12](output/2027-01-01.md)
 
 ## SQL
 - **Day 217** (`2026-08-05`): [Materialized Views & Incremental Refresh Pipelines (Day 217)](output/2026-08-05.md)
@@ -1511,4 +1520,5 @@ Browse daily lessons filtered by technical domain.
 - **Day 363** (`2026-12-29`): [ACID Compliance & Isolation Levels (READ COMMITTED vs SERIALIZABLE) (Day 363)](output/2026-12-29.md)
 - **Day 364** (`2026-12-30`): [Partitioning Strategies: Range vs List vs Hash Partitioning (Day 364)](output/2026-12-30.md)
 - **Day 365** (`2026-12-31`): [JSONB Inverted Indexing & Querying in PostgreSQL (Day 365)](output/2026-12-31.md)
+- **Day 1** (`2027-01-01`): [Advanced Window Functions: `DENSE_RANK()`, `LEAD()`, and `LAG()`](output/2027-01-01.md)
 
