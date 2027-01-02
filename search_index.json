@@ -2548,5 +2548,22 @@
       "Machine Learning": "Scaled Dot-Product Attention & Multi-Head Attention in Transformers",
       "Interview Questions": "How do you design a high-availability Distributed Rate Limiter?"
     }
+  },
+  {
+    "date": "2027-01-02",
+    "day_num": 2,
+    "file_path": "output/2027-01-02.md",
+    "topics": {
+      "Python": "Structural Pattern Matching & Guard Clauses",
+      "SQL": "Recursive Common Table Expressions (CTEs) for Hierarchical Data",
+      "Cybersecurity": "AES-256-GCM Authenticated Encryption vs Cipher Block Chaining (CBC) (Day 2)",
+      "Data Analysis": "Automated Data Quality Auditing with Great Expectations (Day 2)",
+      "Linux": "Writing Systemd Service Units with Auto-Restart & Resource Limits (Day 2)",
+      "Git": "Binary Search Bug Hunting with `git bisect run` (Day 2)",
+      "Networking": "DNS Resolution Flow: Recursive Resolver vs Authoritative Nameservers (Day 2)",
+      "Docker": "Container Rootless Execution Mode & User Namespaces (Day 2)",
+      "Machine Learning": "Low-Rank Adaptation (LoRA) for Fine-Tuning LLMs (Day 2)",
+      "Interview Questions": "Explain database connection pooling and how to prevent connection exhaustion. (Day 2)"
+    }
   }
 ]
